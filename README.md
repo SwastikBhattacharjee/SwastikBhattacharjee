@@ -118,7 +118,7 @@
 <!-- SPOTIFY SCENE WITH THE SPOTIFY SONG PLAYING ANIMATION -->
 <div align="center">
 <!-- HEADING -->
-<h2> Playing this on Spotify 🎧 </h2>
+<h2> A Random Joke 😂 </h2>
 </div>
 
 <!-- Song Playing Animation -->
