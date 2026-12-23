@@ -84,7 +84,7 @@
 <!-- Firebase -->
 <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>&nbsp;&nbsp;&nbsp;&nbsp;
 <!-- Flask -->
-<img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/>&nbsp;&nbsp;&nbsp;&nbsp;
+<!-- <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flastk" width="40" height="40"/>&nbsp;&nbsp;&nbsp;&nbsp; -->
 <!-- Heroku -->
 <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/>&nbsp;&nbsp;&nbsp;&nbsp;
 <!-- HTML -->
@@ -125,7 +125,7 @@
 <div align="center"  style="display: flex; flex-wrap: wrap; flex-direction: row; justify-content: space-evenly; gap: 50px 10px; align-items: center;">
 
 <!-- Song Playing Animation GIF Image -->
-<img align="center" alt="GIF" height="170px" src="https://novatorem.visualbean.vercel.app/api/spotify" />
+<img align="center" alt="GIF" height="170px" src="https://readme-jokes.vercel.app/api" />
 
 </div>
 
@@ -176,7 +176,7 @@
 <!-- <SPACING ENDS> -->
 
 <!-- Activity Graph Image -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SwastikBhattacharjee&theme=merko" width="100%"/>
+<img src="https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=SwastikBhattacharjee&theme=mac" width="100%"/>
 
 <!-- <SPACING STARTS> -->
 <p></p>
@@ -204,7 +204,7 @@
 <h2> My Report [📝] </h2>
 
 <!-- TROPHY DISPLAY IMAGE -->
-<img align="center" style="margin-bottom: 50px" src="https://github-profile-trophy.vercel.app/?username=SwastikBhattacharjee&amp;column=4&amp;margin-w=10&amp;margin-h=15" alt="Swastik's Github Stats" />
+<img align="center" style="margin-bottom: 50px" src="https://github-profile-repo.vercel.app/?username=SwastikBhattacharjee&amp;column=4&amp;margin-w=10&amp;margin-h=15&amp;theme=onedark" alt="Swastik's Github Stats" />
 
 </div>
 
